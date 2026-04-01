@@ -1,0 +1,8 @@
+[package]
+name = "zerocode"
+version = "0.0.1"
+edition = "2024"
+description = "Placeholder for an upcoming high-performance CLI tool."
+license = "MIT"
+
+[dependencies]

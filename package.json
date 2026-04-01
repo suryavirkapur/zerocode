@@ -1,0 +1,21 @@
+{
+  "name": "zerocode",
+  "version": "0.0.1",
+  "description": "Placeholder for an upcoming high-performance CLI tool.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/suryavirkapur/zerocode.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/suryavirkapur/zerocode/issues"
+  },
+  "homepage": "https://github.com/suryavirkapur/zerocode#readme"
+}
